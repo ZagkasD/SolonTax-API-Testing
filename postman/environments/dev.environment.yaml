@@ -27,4 +27,6 @@ values:
     description: Overwrite start dates
   - key: mmType
     value: '215'
+  - key: currentDate
+    value: ''
 color: 0

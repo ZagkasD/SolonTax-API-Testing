@@ -1,0 +1,59 @@
+$kind: http-request
+url: "{{contacts-endpoint}}"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"contactTypeDetails\": {\r
+
+    \    \"contactTypeCode\": \"PR086\"\r
+
+    \  },\r
+
+    \  \"communicationChannelCode\": \"EMAIL\",\r
+
+    \  \"recipientPartyRole\": {\r
+
+    \    \"id\": \"{{partyRoleId}}\"\r
+
+    \  },\r
+
+    \  \"parameters\": [\r
+
+    \    {\r
+
+    \      \"name\": \"completionDate\",\r
+
+    \      \"value\": \"{{currentDate}}\"\r
+
+    \    },\r
+
+    \    {\r
+
+    \      \"name\": \"completionDateTime\",\r
+
+    \      \"value\": \"{{currentDate}}\"\r
+
+    \    },\r
+
+    \    {\r
+
+    \      \"name\": \"numberOfIINCodesGenerated\",\r
+
+    \      \"value\": \"{{numberOfIINCodesGenerated}}\"\r
+
+    \    },\r
+
+    \    {\r
+
+    \      \"name\": \"numberOfPersonsWithoutAnIINCode\",\r
+
+    \      \"value\": \"{{numberOfPersonsWithoutAnIINCode}}\"\r
+
+    \    }\r
+
+    \  ]\r
+
+    }"
+order: 1807

@@ -1,0 +1,43 @@
+$kind: http-request
+url: "{{natural-person-endpoint}}"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"requestId\": \"Zagkas_ID\",\r
+
+    \    \"mapId\": \"{{partyId}}\",\r
+
+    \    \"dateOfInformation\": \"{{currentDate}}\",\r
+
+    \    \"sourceOfInformationCode\": \"10\",\r
+
+    \    \"educationRecords\": [\r
+
+    \        {\r
+
+    \            \"typeOfUpdate\": \"N\",\r
+
+    \            \"educationTypeCode\": \"GENERAL\",\r
+
+    \            \"educationRegisterLearnerId\": \"1\",\r
+
+    \            \"validFrom\": \"{{validFrom}}\"\r
+
+    \            // \"validTo\": \"2026-11-10\",\r
+
+    \            // \"cancelationDate\": \"2026-11-10\",\r
+
+    \            // \"cancelationReasonCode\": \"string\"\r
+
+    \        }\r
+
+    \    ]\r
+
+    }"
+scripts:
+  - type: beforeRequest
+    code: ""
+    language: text/javascript
+order: 21473

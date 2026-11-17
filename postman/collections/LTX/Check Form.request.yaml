@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: "{{check-form-endpoint}}"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"formTypeCode\": \"NAT_REG\",\r
+
+    \    \"filingTypeCL\":\"ORIGINAL\",\r
+
+    \    \"sourceCL\":\"API\",\r
+
+    \    \"receiveDate\": \"2026-11-17\",\r
+
+    \    \"formData\": \"{\\\"names\\\":[{\\\"lastName\\\":\\\"Zagkas\\\",\\\"avdNumber\\\":\\\"1\\\",\\\"firstName\\\":\\\"Dimos GR gcpzwlll\\\",\\\"validFrom\\\":\\\"2000-01-01\\\",\\\"typeOfUpdate\\\":\\\"N\\\"}],\\\"groups\\\":[],\\\"mmTypes\\\":[],\\\"contacts\\\":[{\\\"validFrom\\\":\\\"2000-01-01\\\",\\\"contactValue\\\":\\\"dzagkas@netcompany.com\\\",\\\"typeOfUpdate\\\":\\\"N\\\",\\\"contactTypeCode\\\":\\\"6\\\"}],\\\"isCreate\\\":true,\\\"licenses\\\":[],\\\"addresses\\\":[{\\\"addressId\\\":\\\"392\\\",\\\"validFrom\\\":\\\"2000-01-01\\\",\\\"typeOfUpdate\\\":\\\"N\\\",\\\"addressTypeCode\\\":\\\"5\\\",\\\"addressObjectTypeCode\\\":\\\"APS\\\"}],\\\"documents\\\":[{\\\"avdNumber\\\":\\\"1\\\",\\\"validFrom\\\":\\\"2000-01-01\\\",\\\"typeOfUpdate\\\":\\\"N\\\",\\\"documentNumber\\\":\\\"1234\\\",\\\"documentTypeCode\\\":\\\"11\\\",\\\"issueCountryCode\\\":\\\"LT\\\"}],\\\"requestId\\\":\\\"Zagkas_ID\\\",\\\"employments\\\":[],\\\"identifiers\\\":[{\\\"validFrom\\\":\\\"2000-01-01\\\",\\\"typeOfUpdate\\\":\\\"N\\\",\\\"identifierValue\\\":\\\"gcpzwlll\\\",\\\"identifierTypeCode\\\":\\\"2\\\"}],\\\"bankAccounts\\\":[],\\\"citizenships\\\":[{\\\"validFrom\\\":\\\"2000-01-01\\\",\\\"typeOfUpdate\\\":\\\"N\\\",\\\"citizenshipCode\\\":\\\"LT\\\"}],\\\"cashRegisters\\\":[],\\\"relationships\\\":[],\\\"representatives\\\":[],\\\"educationRecords\\\":[],\\\"basicPersonalData\\\":{\\\"gender\\\":\\\"V\\\",\\\"dateOfBirth\\\":\\\"2000-01-01\\\",\\\"dateOfDeath\\\":\\\"2020-01-01\\\",\\\"placeOfBirth\\\":\\\"LT\\\",\\\"typeOfUpdate\\\":\\\"N\\\"},\\\"dateOfInformation\\\":\\\"2000-01-01\\\",\\\"sourceOfInformationCode\\\":\\\"10\\\"}\"\r
+
+    }"
+order: 7473

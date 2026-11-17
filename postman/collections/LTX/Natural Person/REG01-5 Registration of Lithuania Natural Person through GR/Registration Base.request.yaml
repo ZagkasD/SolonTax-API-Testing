@@ -1,4 +1,5 @@
 $kind: http-request
+description: The dateOfInformation will set the party state start date and the party role start date. Act reg uses those for validations.
 url: "{{natural-person-endpoint}}"
 method: POST
 body:
@@ -7,7 +8,7 @@ body:
 
     \    \"requestId\": \"Zagkas_ID\",\r
 
-    \    \"dateOfInformation\": \"{{currentDate}}\",\r
+    \    \"dateOfInformation\": \"{{validFrom}}\",\r
 
     \    \"sourceOfInformationCode\": \"10\",\r
 
@@ -19,7 +20,9 @@ body:
 
     \        \"gender\": \"V\",\r
 
-    \        \"dateOfBirth\": \"{{validFrom}}\"\r
+    \        \"dateOfBirth\": \"{{validFrom}}\",\r
+
+    \        \"dateOfDeath\":\"{{dateOfDeath}}\"\r
 
     \    },\r
 

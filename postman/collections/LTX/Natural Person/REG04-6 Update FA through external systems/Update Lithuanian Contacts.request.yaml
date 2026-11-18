@@ -1,5 +1,5 @@
 $kind: http-request
-name: Update Lithuanian Contacts
+name: Contacts
 url: https://solon-lith-dev.centraldg6.athens.intrasoft-intl.private/data-integration/natural-persons
 method: POST
 body:

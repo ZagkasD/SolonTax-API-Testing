@@ -1,5 +1,5 @@
 $kind: http-request
-name: Update Lithuanian Citizenship
+name: Citizenships
 url: "{{natural-person-endpoint}}"
 method: POST
 body:

@@ -1,0 +1,33 @@
+$kind: http-request
+url: "{{natural-person-endpoint}}"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"requestId\": \"Zagkas_ID\",\r
+
+    \    \"mapId\": \"{{partyId}}\",\r
+
+    \    \"dateOfInformation\": \"{{currentDate}}\",\r
+
+    \    \"sourceOfInformationCode\": \"6012\", //SODRA-VSDFV\r
+
+    \    \"mmTypes\": [\r
+
+    \        {\r
+
+    \            \"typeOfUpdate\": \"N\",\r
+
+    \            \"mmTypeCode\": \"216\",\r
+
+    \            \"validFrom\": \"{{validFrom}}\",\r
+
+    \            \"validTo\": \"{{validTo}}\"\r
+
+    \        }\r
+
+    \    ]\r
+
+    }"
+order: 2000

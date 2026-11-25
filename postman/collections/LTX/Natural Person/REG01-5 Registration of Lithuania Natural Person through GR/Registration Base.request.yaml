@@ -20,9 +20,7 @@ body:
 
     \        \"gender\": \"V\",\r
 
-    \        \"dateOfBirth\": \"{{validFrom}}\",\r
-
-    \        \"dateOfDeath\":\"{{dateOfDeath}}\"\r
+    \        \"dateOfBirth\": \"{{validFrom}}\"\r
 
     \    },\r
 

@@ -1,5 +1,7 @@
 name: dev
 values:
+  - key: legal-person-endpoint
+    value: 'https://solon-lith-dev.centraldg6.athens.intrasoft-intl.private/data-integration/legal-persons'
   - key: natural-person-endpoint
     value: 'https://solon-lith-dev.centraldg6.athens.intrasoft-intl.private/data-integration/natural-persons'
   - key: farm-endpoint

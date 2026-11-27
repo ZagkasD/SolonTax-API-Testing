@@ -7,7 +7,7 @@ values:
   - key: form-submission-endpoint
     value: 'https://solon-lith-test.centraldg6.athens.intrasoft-intl.private/api-gateway/ui-configuration/lt-forms/ACT_REG/submit'
   - key: contacts-endpoint
-    value: 'https://solon-lith-dev.centraldg6.athens.intrasoft-intl.private/api-gateway/contact-management/contacts/quick-send'
+    value: 'https://solon-lith-dev.centraldg6.athens.intrasoft-intl.private/api-gateway/contact-management/contacts/lt-quick-send'
   - key: address14
     value: '417310772301'
   - key: addressObjectTypeCode

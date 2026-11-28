@@ -1,0 +1,43 @@
+$kind: http-request
+url: "{{contacts-endpoint}}"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"contactTypeDetails\": {\r
+
+    \    \"contactTypeCode\": \"PR061\"\r
+
+    \  },\r
+
+    \  \"communicationChannelCode\": \"MAP_MSG\",\r
+
+    \  \"recipientPartyRole\": {\r
+
+    \    \"id\": \"{{partyRoleId}}\"\r
+
+    \  },\r
+
+    \  \"parameters\": [\r
+
+    \    {\r
+
+    \      \"name\": \"startDate\",\r
+
+    \      \"value\": \"{{startDate}}\"\r
+
+    \    },\r
+
+    \    {\r
+
+    \      \"name\": \"endDate\",\r
+
+    \      \"value\": \"{{endDate}}\"\r
+
+    \    }\r
+
+    \  ]\r
+
+    }"
+order: 2000

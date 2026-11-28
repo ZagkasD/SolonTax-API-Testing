@@ -11,7 +11,7 @@ body:
 
     \  },\r
 
-    \  \"communicationChannelCode\": \"EMAIL\",\r
+    \  \"communicationChannelCode\": \"MAP_MSG\",\r
 
     \  \"recipientPartyRole\": {\r
 

@@ -1,0 +1,36 @@
+name: stg
+values:
+  - key: legal-person-endpoint
+    value: 'https://solon-lith-stg.centraldg6.athens.intrasoft-intl.private/data-integration/legal-persons'
+  - key: natural-person-endpoint
+    value: 'https://solon-lith-stg.centraldg6.athens.intrasoft-intl.private/data-integration/natural-persons'
+  - key: farm-endpoint
+    value: 'https://solon-lith-stg.centraldg6.athens.intrasoft-intl.private/data-integration/farm-data'
+  - key: form-submission-endpoint
+    value: 'https://solon-lith-stg.centraldg6.athens.intrasoft-intl.private/api-gateway/ui-configuration/lt-forms/ACT_REG/submit'
+  - key: contacts-endpoint
+    value: 'https://solon-lith-stg.centraldg6.athens.intrasoft-intl.private/api-gateway/contact-management/contacts/lt-quick-send'
+  - key: address14
+    value: '417310773295'
+  - key: addressObjectTypeCode
+    value: A_KOM
+    description: address13
+  - key: addressId
+    value: 5e8b0236-4333-4479-b437-e8502dd9e3cf
+  - key: mainActivityType
+    value: '011100'
+  - key: mainActivityDescription
+    value: 'Growing of cereals (except rice), leguminous crops and oil seeds'
+  - key: otherActivityType
+    value: '011200'
+  - key: otherActivityDescription
+    value: Growing of rice
+  - key: manualStartDate
+    value: '2026-10-30'
+    disabled: true
+    description: Overwrite start dates
+  - key: mmType
+    value: '215'
+  - key: currentDate
+    value: ''
+color: 240

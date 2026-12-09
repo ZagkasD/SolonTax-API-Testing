@@ -17,7 +17,7 @@ body:
 
     \        {\r
 
-    \            \"typeOfUpdate\": \"C\",\r
+    \            \"typeOfUpdate\": \"{{typeOfUpdate}}\",\r
 
     \            \"addressId\": \"{{address14}}\",\r
 

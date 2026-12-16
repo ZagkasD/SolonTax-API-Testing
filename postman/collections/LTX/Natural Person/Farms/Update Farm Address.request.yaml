@@ -1,0 +1,33 @@
+$kind: http-request
+url: "{{farm-endpoint}}}}"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"requestId\": \"Zagkas\",\r
+
+    \  \"mapId\": \"{{farmPartyId}}\",\r
+
+    \  \"dateOfInformation\": \"{{currentDate}}\",\r
+
+    \  \"sourceOfInformationCode\": \"44\",\r
+
+    \  \"addresses\": [\r
+
+    \    {\r
+
+    \      \"typeOfUpdate\": \"K\",\r
+
+    \      \"addressTypeCode\": \"43\",\r
+
+    \      \"validFrom\": \"{{validFrom}}\",\r
+
+    \      \"validTo\": \"{{validTo}}\"\r
+
+    \    }\r
+
+    \  ]\r
+
+    }"
+order: 9000
